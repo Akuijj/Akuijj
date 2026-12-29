@@ -1,48 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232" fill="none">
-  <defs>
-    <linearGradient id="cGrad" x1="0" y1="0" x2="440" y2="232" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F4EFE6" />
-    </linearGradient>
-    <clipPath id="cClip">
-      <rect x="0.5" y="0.5" width="439" height="231" rx="14" />
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 192" width="440" height="192" fill="none">
+  <rect x="0.5" y="0.5" width="439" height="191" rx="12" fill="#FAFAF8" stroke="#E1DFD9" stroke-width="1" />
 
-  <g clip-path="url(#cClip)">
-    <rect width="440" height="232" fill="url(#cGrad)" />
-    <rect x="0" y="0" width="440" height="3" fill="#9A6512" opacity="0.7" />
+  <!-- Top row: eyebrow + clean arrow -->
+  <circle cx="30" cy="34" r="3.5" fill="#1A7F37" />
+  <text x="42" y="38" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#7D8590">CLI TOOL · PYTHON</text>
+  <text x="412" y="39" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="16" font-weight="500" fill="#7D8590">↗</text>
 
-    
-        <g transform="translate(352, 26)" opacity="0.9">
-          <rect x="0" y="0" width="60" height="60" rx="12" fill="#DCF4E3" stroke="#1A7F37" stroke-opacity="0.45" stroke-width="1" />
-          <path d="M 18 22 L 26 30 L 18 38" stroke="#1A7F37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-          <line x1="30" y1="38" x2="42" y2="38" stroke="#1A7F37" stroke-width="2" stroke-linecap="round" />
-          <path d="M 36 17 L 36 29 M 31 24 L 36 29 L 41 24" stroke="#9A6512" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-        </g>
+  <!-- Title -->
+  <text x="26" y="76" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="22" font-weight="700" letter-spacing="-0.3" fill="#141619">igdownloader</text>
 
-    <!-- Category badge -->
-    <text x="26" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#9A6512">PYTHON CLI · MEDIA</text>
+  <!-- Description -->
+  <text x="26" y="106" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#57606A">Cross-platform CLI for downloading Instagram Reels,</text>
+  <text x="26" y="126" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#57606A">carousels &amp; profiles with FFmpeg and single JSON.</text>
 
-    <!-- Title -->
-    <text x="26" y="76" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="25" font-weight="800" letter-spacing="-0.4" fill="#171411">igdownloader</text>
-
-    <!-- Description -->
-    <text x="26" y="108" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#575047">Cross-platform CLI for Instagram Reels, carousels</text>
-    <text x="26" y="129" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#575047">&amp; profiles with FFmpeg merge and single metadata.json.</text>
-
-    <!-- Tech pills -->
-    <rect x="26" y="156" width="62" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="57.0" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">Python</text>
-    <rect x="95" y="156" width="62" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="126.0" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">yt-dlp</text>
-    <rect x="164" y="156" width="62" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="195.0" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">FFmpeg</text>
-    <rect x="233" y="156" width="55" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="260.5" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">Click</text>
-    <rect x="295" y="156" width="48" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="319.0" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">Rich</text>
-    <rect x="350" y="156" width="62" height="24" rx="6" fill="#F4EFE6" stroke="#E0D7C7" stroke-width="1" /><text x="381.0" y="171.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="500" fill="#2D2720">SQLite</text>
-
-    <!-- Footer link cue -->
-    <line x1="26" y1="194" x2="414" y2="194" stroke="#E3DCD0" stroke-width="1" />
-    <text x="26" y="216" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11.5" font-weight="600" fill="#9A6512">Explore repository →</text>
-    <text x="414" y="216" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#8A8175">Akuijj/igdownloader</text>
-  </g>
-  <rect x="0.5" y="0.5" width="439" height="231" rx="14" stroke="#E3DCD0" stroke-width="1" />
+  <!-- Bottom subtle hairline & clean stack metadata -->
+  <line x1="26" y1="150" x2="414" y2="150" stroke="#E1DFD9" stroke-width="1" />
+  <text x="26" y="173" xml:space="preserve" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="11" fill="#7D8590">Python  ·  yt-dlp  ·  FFmpeg  ·  Click  ·  SQLite</text>
 </svg>
