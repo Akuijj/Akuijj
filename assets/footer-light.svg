@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 68" width="900" height="68" fill="none">
+  <defs>
+    <linearGradient id="fLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9A6512" stop-opacity="0" />
+      <stop offset="50%" stop-color="#9A6512" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9A6512" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="67" rx="12" fill="#FFFFFF" stroke="#E3DCD0" stroke-width="1" />
+  <rect x="150" y="0.5" width="600" height="1.5" fill="url(#fLine)" />
+  <text x="450" y="39" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="12.5" letter-spacing="0.6" fill="#575047">
+    <tspan fill="#9A6512">✦</tspan>  Crafted with precision · Always learning, always building  <tspan fill="#9A6512">✦</tspan>
+  </text>
+</svg>
